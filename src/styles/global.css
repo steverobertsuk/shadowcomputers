@@ -548,7 +548,9 @@ li a:not(.nav-link):not(.footer-ext-link) {
   flex-shrink: 0;
 }
 
-.service-card-icon i {
+/* Font Awesome replaces the <i> with an <svg>, so style both. */
+.service-card-icon i,
+.service-card-icon svg {
   width: 22px;
   height: 22px;
   font-size: 22px;
@@ -781,7 +783,8 @@ li a:not(.nav-link):not(.footer-ext-link) {
   flex-shrink: 0;
 }
 
-.contact-method-icon i {
+.contact-method-icon i,
+.contact-method-icon svg {
   width: 20px;
   height: 20px;
   font-size: 20px;
@@ -876,7 +879,8 @@ li a:not(.nav-link):not(.footer-ext-link) {
     transform var(--dur-fast) var(--ease-out);
 }
 
-.btn-submit i {
+.btn-submit i,
+.btn-submit svg {
   font-size: 16px;
   line-height: 1;
 }

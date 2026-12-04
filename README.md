@@ -53,7 +53,7 @@ shadowcomputers.uk/
 
 ```bash
 npm install
-npm run dev         # Serves at http://localhost:8081 with live reload
+npm run dev         # Serves at http://localhost:7771 with live reload
 npm run watch       # dev server via scripts/watch.mjs (optional background build)
 ```
 
@@ -62,7 +62,7 @@ npm run watch       # dev server via scripts/watch.mjs (optional background buil
 ```bash
 npm run build       # astro check + build + OG images + /_errors/ copies into dist/client/
 npm run build:local # build + accessible-name audit
-npm run preview     # preview the production build on :8081
+npm run preview     # preview the production build on :7771
 ```
 
 ## OG images

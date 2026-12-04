@@ -6,9 +6,9 @@
   "description": "Shadow Computers website — Hosting, Web & Media Systems",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro check && astro build && node --use-system-ca ./scripts/generate-og-images.mjs dist && node ./scripts/copy-error-pages.mjs dist && node -e \"const fs=require('fs');['.wrangler/deploy/config.json','dist/client/wrangler.json'].forEach(p=>{try{fs.unlinkSync(p)}catch(_){}})\"",
+    "build": "astro check && astro build && node ./scripts/with-system-ca.mjs ./scripts/generate-og-images.mjs dist && node ./scripts/copy-error-pages.mjs dist && node -e \"const fs=require('fs');['.wrangler/deploy/config.json','dist/client/wrangler.json'].forEach(p=>{try{fs.unlinkSync(p)}catch(_){}})\"",
     "build:local": "npm run build && node ./scripts/check-accessible-names.mjs dist",
-    "og:generate": "astro build && node --use-system-ca ./scripts/generate-og-images.mjs --force dist",
+    "og:generate": "astro build && node ./scripts/with-system-ca.mjs ./scripts/generate-og-images.mjs --force dist",
     "preview": "astro preview",
     "watch": "node ./scripts/watch.mjs",
     "format": "prettier --write . --ignore-unknown",
